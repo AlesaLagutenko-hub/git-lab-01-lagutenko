@@ -1,2 +1,3 @@
 Personal budget calculator
 Income and expenses tracking
+Monthly financial planning
