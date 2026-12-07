@@ -1,1 +1,2 @@
 Personal budget calculator
+Income and expenses tracking
